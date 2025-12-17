@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Neel Shingavi</h1>
+<h1 align="center">Neel Shingavi</h1>
 <h3 align="center">A passionate backend developer and a ML enthusiast from India</h3>
 
 - 🌱 I’m currently learning **MERN stack**
